@@ -466,7 +466,6 @@
           <article class="post-card">
             <div class="post-header">
 <h2 class="post-title">${escapeHtml((post.title || post.header || '').replace(/^(\s*相片\s*)+/g, '').trim())}</h2>
-<span class="category-badge">${escapeHtml(post.category)}</span>
             </div>
             <div class="post-date">${escapeHtml(post.date)}</div>
 ${(post.content || post.body) ? `<div class="post-content">${linkify((post.content || post.body).replace(/^(\s*相片\s*)+/g, '').trim())}</div>` : ''}            ${mediaHtml}
@@ -545,7 +544,7 @@ ${(post.content || post.body) ? `<div class="post-content">${linkify((post.conte
   }
 }
 
-    renderFilterTags();
+    //renderFilterTags();
     renderPosts();
   </script>
 </body>
